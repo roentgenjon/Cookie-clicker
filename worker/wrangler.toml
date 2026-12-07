@@ -16,5 +16,5 @@ database_name = "cookie-clicker-db"
 [vars]
 ALLOWED_ORIGIN = "*"
 # Admin-Konten (Namen reserviert). Erste Registrierung nur mit Setup-Code (hier nur der Hash).
-ADMINS = "Avocado3seb,Entity_2806"
+ADMINS = "Avocado3seb,Entity_2806,crim"
 ADMIN_SETUP_HASH = "e0f0d9abd8be54d386fd944f50c3f32ad64df42fb6273c0270baf8b2b1a21240"
